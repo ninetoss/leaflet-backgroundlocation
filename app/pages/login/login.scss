@@ -1,0 +1,20 @@
+/* login.scss content */
+
+.login-logo {
+  min-height: 200px;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.login-logo img {
+  max-width: 150px;
+}
+
+.login-form {
+  padding: 16px;
+}
+
+/* Added specific spacing for React Ionic inputs to match the SCSS ion-input margin */
+ion-input {
+  margin-bottom: 10px;
+}

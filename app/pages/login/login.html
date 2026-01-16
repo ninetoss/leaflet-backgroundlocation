@@ -1,0 +1,60 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Login</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <div class="login-logo">
+    <img src="assets/img/appicon.svg" alt="Ionic Logo" />
+  </div>
+
+  <div class="login-form">
+    <form (ngSubmit)="onLogin()">
+      
+      <ion-input
+        label="Username"
+        labelPlacement="stacked"
+        fill="solid"
+        [(ngModel)]="username"
+        name="username"
+        type="text"
+        spellcheck="false"
+        autocapitalize="off"
+        required
+        class="ion-margin-bottom"
+      ></ion-input>
+
+      <ion-input
+        label="Password"
+        labelPlacement="stacked"
+        fill="solid"
+        [(ngModel)]="password"
+        name="password"
+        type="password"
+        required
+        class="ion-margin-bottom"
+      ></ion-input>
+
+      <ion-text color="danger" class="ion-text-center" *ngIf="errorMessage">
+        <p style="white-space: pre-line;">{{ errorMessage }}</p>
+      </ion-text>
+
+      <ion-row>
+        <ion-col>
+          <ion-button type="submit" expand="block">
+            Login
+          </ion-button>
+        </ion-col>
+        <ion-col>
+          <ion-button (click)="onSignup()" color="light" expand="block">
+            Signup
+          </ion-button>
+        </ion-col>
+      </ion-row>
+    </form>
+  </div>
+</ion-content>
